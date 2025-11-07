@@ -1,0 +1,4 @@
+  adding: email_client_final/ (stored 0%)
+  adding: email_client_final/email_downloader.py (deflated 78%)
+  adding: email_client_final/README.md (deflated 58%)
+  adding: email_client_final/results/ (stored 0%)

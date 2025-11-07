@@ -1,0 +1,6 @@
+  adding: email_client_enhanced/ (stored 0%)
+  adding: email_client_enhanced/email_downloader.py (deflated 78%)
+  adding: email_client_enhanced/README.md (deflated 58%)
+  adding: email_client_enhanced/results/ (stored 0%)
+  adding: email_client_enhanced/results/andreasaustermann@t-online.de/ (stored 0%)
+  adding: email_client_enhanced/results/andreasaustermann@t-online.de/emails_20251103_165712.json (deflated 36%)
